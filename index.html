@@ -10,15 +10,11 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   :root {
     --ink: #0f0e0c; --ink2: #3a3832; --mist: #f5f2ec; --mist2: #ede9e0;
-    --accent: #c85a1e; --accent2: #e87640; --sage: #3b5c3a; --line: rgba(15,14,12,0.12); --r: 10px;
+    --accent: #c85a1e; --accent2: #e87640; --sage: #3b5c3a; --line: rgba(15,14,12,0.12);
   }
   html { scroll-behavior: smooth; }
   body { font-family: 'DM Sans', sans-serif; background: var(--mist); color: var(--ink); overflow-x: hidden; }
-  nav {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 1.25rem 3rem; border-bottom: 1px solid var(--line);
-    background: var(--mist); position: sticky; top: 0; z-index: 100;
-  }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 3rem; border-bottom: 1px solid var(--line); background: var(--mist); position: sticky; top: 0; z-index: 100; }
   .logo { font-family: 'DM Serif Display', serif; font-size: 1.5rem; letter-spacing: -0.5px; }
   .logo span { color: var(--accent); }
   nav ul { list-style: none; display: flex; gap: 2rem; }
@@ -28,48 +24,27 @@
   .nav-cta:hover { background: var(--accent) !important; color: #fff !important; }
   .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 88vh; border-bottom: 1px solid var(--line); }
   .hero-left { padding: 5rem 3rem; display: flex; flex-direction: column; justify-content: center; border-right: 1px solid var(--line); }
-  .hero-tag {
-    display: inline-flex; align-items: center; gap: 8px;
-    background: var(--mist2); border: 1px solid var(--line); border-radius: 100px;
-    padding: 0.35rem 1rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em;
-    text-transform: uppercase; color: var(--accent); margin-bottom: 2rem; width: fit-content;
-  }
+  .hero-tag { display: inline-flex; align-items: center; gap: 8px; background: var(--mist2); border: 1px solid var(--line); border-radius: 100px; padding: 0.35rem 1rem; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 2rem; width: fit-content; }
   .hero-tag::before { content: '●'; font-size: 0.5rem; animation: pulse 2s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
   h1 { font-family: 'DM Serif Display', serif; font-size: clamp(2.8rem, 5vw, 4.5rem); line-height: 1.05; letter-spacing: -1.5px; margin-bottom: 1.5rem; }
   h1 em { color: var(--accent); font-style: italic; }
   .hero-sub { font-size: 1.05rem; color: var(--ink2); line-height: 1.7; max-width: 460px; margin-bottom: 2.5rem; font-weight: 300; }
   .waitlist-form { display: flex; gap: 0.5rem; max-width: 460px; margin-bottom: 1.25rem; }
-  .waitlist-form input {
-    flex: 1; padding: 0.85rem 1.25rem; border: 1.5px solid var(--line); border-radius: 100px;
-    background: #fff; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; color: var(--ink);
-    outline: none; transition: border-color 0.2s;
-  }
+  .waitlist-form input { flex: 1; padding: 0.85rem 1.25rem; border: 1.5px solid var(--line); border-radius: 100px; background: #fff; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; color: var(--ink); outline: none; transition: border-color 0.2s; }
   .waitlist-form input:focus { border-color: var(--accent); }
   .waitlist-form input::placeholder { color: #aaa; }
-  .waitlist-form button {
-    padding: 0.85rem 1.5rem; background: var(--accent); color: #fff;
-    border: none; border-radius: 100px; font-family: 'DM Sans', sans-serif;
-    font-size: 0.9rem; font-weight: 600; cursor: pointer; white-space: nowrap;
-    transition: background 0.2s, transform 0.1s;
-  }
+  .waitlist-form button { padding: 0.85rem 1.5rem; background: var(--accent); color: #fff; border: none; border-radius: 100px; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 600; cursor: pointer; white-space: nowrap; transition: background 0.2s, transform 0.1s; }
   .waitlist-form button:hover { background: var(--accent2); }
   .waitlist-form button:active { transform: scale(0.97); }
-  .hero-social-proof { font-size: 0.82rem; color: var(--ink2); display: flex; align-items: center; gap: 10px; }
+  .waitlist-form button:disabled { opacity: 0.6; cursor: not-allowed; }
+  .hero-social-proof { font-size: 0.82rem; color: var(--ink2); display: flex; align-items: center; gap: 10px; margin-top: 1rem; }
   .avatars { display: flex; }
-  .avatars span {
-    width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--mist);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 0.7rem; font-weight: 600; color: #fff; margin-left: -8px;
-  }
+  .avatars span { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--mist); display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 600; color: #fff; margin-left: -8px; }
   .avatars span:first-child { margin-left: 0; }
   .hero-right { background: var(--ink); padding: 3rem 2.5rem; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative; overflow: hidden; }
   .hero-right::before { content: ''; position: absolute; top: -60px; right: -60px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(200,90,30,0.25) 0%, transparent 70%); pointer-events: none; }
-  .dashboard-mock {
-    background: #1a1916; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px;
-    padding: 1.5rem; width: 100%; max-width: 440px;
-    box-shadow: 0 40px 80px rgba(0,0,0,0.5); animation: float 6s ease-in-out infinite;
-  }
+  .dashboard-mock { background: #1a1916; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 1.5rem; width: 100%; max-width: 440px; box-shadow: 0 40px 80px rgba(0,0,0,0.5); animation: float 6s ease-in-out infinite; }
   @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
   .dash-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
   .dash-title { font-size: 0.78rem; font-weight: 600; color: rgba(255,255,255,0.5); letter-spacing: 0.08em; text-transform: uppercase; }
@@ -95,7 +70,7 @@
   .how { padding: 5rem 3rem; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
   .how-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
   .how h2 { font-family: 'DM Serif Display', serif; font-size: 2.5rem; line-height: 1.1; letter-spacing: -1px; margin-bottom: 1.5rem; }
-  .how p { font-size: 0.95rem; color: var(--ink2); line-height: 1.7; font-weight: 300; margin-bottom: 2rem; }
+  .how > div > p { font-size: 0.95rem; color: var(--ink2); line-height: 1.7; font-weight: 300; margin-bottom: 2rem; }
   .steps { display: flex; flex-direction: column; gap: 1.25rem; }
   .step { display: flex; gap: 1rem; align-items: flex-start; }
   .step-num { width: 32px; height: 32px; border-radius: 50%; background: var(--ink); color: var(--mist); display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 700; flex-shrink: 0; }
@@ -108,16 +83,16 @@
   .contact-name { font-size: 0.85rem; font-weight: 600; }
   .contact-co { font-size: 0.75rem; color: var(--ink2); }
   .contact-status { font-size: 0.7rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 100px; }
-  .status-new { background: #e8f4e8; color: #2a6a2a; }
   .status-hot { background: #fde8e0; color: #a33a1a; }
   .status-close { background: #e8e0fd; color: #4a2da0; }
-  .testimonial { background: var(--ink); color: var(--mist); padding: 5rem 3rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); }
+  .status-new { background: #e8f4e8; color: #2a6a2a; }
+  .testimonial { background: var(--ink); color: var(--mist); padding: 5rem 3rem; text-align: center; }
   .testimonial blockquote { font-family: 'DM Serif Display', serif; font-size: clamp(1.5rem, 3vw, 2.2rem); font-style: italic; line-height: 1.3; max-width: 700px; margin: 0 auto 2rem; opacity: 0.9; }
   .testimonial cite { font-size: 0.85rem; opacity: 0.5; }
   .waitlist-section { padding: 6rem 3rem; border-top: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .waitlist-section .wl-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
+  .wl-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 1rem; }
   .waitlist-section h2 { font-family: 'DM Serif Display', serif; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.1; letter-spacing: -1px; margin-bottom: 1rem; max-width: 600px; }
-  .waitlist-section p { font-size: 0.95rem; color: var(--ink2); max-width: 460px; margin-bottom: 2.5rem; font-weight: 300; line-height: 1.7; }
+  .waitlist-section > p { font-size: 0.95rem; color: var(--ink2); max-width: 460px; margin-bottom: 2.5rem; font-weight: 300; line-height: 1.7; }
   .waitlist-section .waitlist-form { max-width: 500px; width: 100%; }
   .perks { display: flex; gap: 2rem; margin-top: 2rem; flex-wrap: wrap; justify-content: center; }
   .perk { font-size: 0.82rem; color: var(--ink2); display: flex; align-items: center; gap: 6px; }
@@ -126,6 +101,8 @@
   footer p { font-size: 0.8rem; color: var(--ink2); }
   .success-msg { display: none; align-items: center; gap: 10px; background: #e8f4e8; border: 1px solid #b5dab5; border-radius: 100px; padding: 0.75rem 1.5rem; font-size: 0.9rem; font-weight: 500; color: #1a5c1a; margin-top: 0.5rem; }
   .success-msg.show { display: flex; }
+  .error-msg { display: none; align-items: center; gap: 10px; background: #fde8e0; border: 1px solid #f5b8a0; border-radius: 100px; padding: 0.75rem 1.5rem; font-size: 0.9rem; font-weight: 500; color: #a33a1a; margin-top: 0.5rem; }
+  .error-msg.show { display: flex; }
 </style>
 </head>
 <body>
@@ -146,10 +123,11 @@
     <p class="hero-sub">NexFlow turns your messy contact lists, scattered emails, and missed follow-ups into a living pipeline that moves your deals forward — automatically.</p>
     <div class="waitlist-form" id="hero-form">
       <input type="email" id="hero-email" placeholder="your@email.com" />
-      <button onclick="joinWaitlist('hero')">Get Early Access</button>
+      <button id="hero-btn" onclick="joinWaitlist('hero')">Get Early Access</button>
     </div>
     <div class="success-msg" id="hero-success">✓ You're on the list! We'll be in touch.</div>
-    <div class="hero-social-proof" style="margin-top:1rem">
+    <div class="error-msg" id="hero-error">Something went wrong. Please try again.</div>
+    <div class="hero-social-proof">
       <div class="avatars">
         <span style="background:#c85a1e">AL</span>
         <span style="background:#3b5c3a">MR</span>
@@ -211,7 +189,10 @@
     <div class="contact-row"><div class="contact-avatar" style="background:#c85a1e">AK</div><div class="contact-info"><div class="contact-name">Amara Kofi</div><div class="contact-co">Vantage AI · CTO</div></div><div class="contact-status status-hot">🔥 Hot</div></div>
     <div class="contact-row"><div class="contact-avatar" style="background:#3b5c3a">PM</div><div class="contact-info"><div class="contact-name">Pilar Mendes</div><div class="contact-co">BlueRidge Co · CEO</div></div><div class="contact-status status-close">Closing</div></div>
     <div class="contact-row"><div class="contact-avatar" style="background:#4a3a8c">SR</div><div class="contact-info"><div class="contact-name">Sam Rivera</div><div class="contact-co">Orbital SaaS · VP Sales</div></div><div class="contact-status status-new">New</div></div>
-    <div style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:0.85rem 1rem"><div style="font-size:0.72rem;color:var(--ink2);margin-bottom:6px;font-weight:600">✨ AI Suggestion</div><div style="font-size:0.82rem;color:var(--ink);line-height:1.5">Follow up with Amara — she opened your proposal 3× today but hasn't replied.</div></div>
+    <div style="background:#fff;border:1px solid var(--line);border-radius:10px;padding:0.85rem 1rem">
+      <div style="font-size:0.72rem;color:var(--ink2);margin-bottom:6px;font-weight:600">✨ AI Suggestion</div>
+      <div style="font-size:0.82rem;color:var(--ink);line-height:1.5">Follow up with Amara — she opened your proposal 3× today but hasn't replied.</div>
+    </div>
   </div>
 </section>
 
@@ -226,9 +207,10 @@
   <p>Early access members get 6 months free, lifetime pricing lock, and direct input on the product roadmap.</p>
   <div class="waitlist-form" id="wl-form">
     <input type="email" id="wl-email" placeholder="your@email.com" />
-    <button onclick="joinWaitlist('wl')">Reserve My Spot</button>
+    <button id="wl-btn" onclick="joinWaitlist('wl')">Reserve My Spot</button>
   </div>
   <div class="success-msg" id="wl-success">✓ You're on the list! We'll be in touch soon.</div>
+  <div class="error-msg" id="wl-error">Something went wrong. Please try again.</div>
   <div class="perks">
     <div class="perk">6 months free</div>
     <div class="perk">Lifetime price lock</div>
@@ -244,20 +226,63 @@
 </footer>
 
 <script>
+  const AIRTABLE_TOKEN = 'patuI30rdzmLp4ETn.190fe57c420339ca096597b09c462a6b0ffb8d033b2e0a395e44058d3245e4a6';
+  const AIRTABLE_BASE  = 'appiyebQ63ZhOM12d';
+  const AIRTABLE_TABLE = 'Customers';
+
   let count = 247;
-  function joinWaitlist(id) {
+
+  async function joinWaitlist(id) {
     const emailEl = document.getElementById(id === 'hero' ? 'hero-email' : 'wl-email');
-    const email = emailEl.value.trim();
-    const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!re.test(email)) { emailEl.style.borderColor = '#c85a1e'; emailEl.focus(); setTimeout(() => emailEl.style.borderColor = '', 1500); return; }
-    count++;
-    document.getElementById('wait-count').textContent = count;
-    document.getElementById(id + '-form').style.display = 'none';
-    document.getElementById(id + '-success').classList.add('show');
-    emailEl.value = '';
+    const btn     = document.getElementById(id + '-btn');
+    const email   = emailEl.value.trim();
+    const re      = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    document.getElementById(id + '-error').classList.remove('show');
+
+    if (!re.test(email)) {
+      emailEl.style.borderColor = '#c85a1e';
+      emailEl.focus();
+      setTimeout(() => emailEl.style.borderColor = '', 1500);
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Saving...';
+
+    try {
+      const res = await fetch(`https://api.airtable.com/v0/${AIRTABLE_BASE}/${AIRTABLE_TABLE}`, {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${AIRTABLE_TOKEN}`,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+          fields: {
+            'Email': email,
+            'Customer Notes': 'Waitlist signup — ' + new Date().toLocaleDateString()
+          }
+        })
+      });
+
+      if (!res.ok) throw new Error('Airtable error');
+
+      count++;
+      document.getElementById('wait-count').textContent = count;
+      document.getElementById(id + '-form').style.display = 'none';
+      document.getElementById(id + '-success').classList.add('show');
+
+    } catch (e) {
+      btn.disabled = false;
+      btn.textContent = id === 'hero' ? 'Get Early Access' : 'Reserve My Spot';
+      document.getElementById(id + '-error').classList.add('show');
+    }
   }
+
   document.querySelectorAll('input[type=email]').forEach(el => {
-    el.addEventListener('keydown', e => { if (e.key === 'Enter') joinWaitlist(el.id.replace('-email', '')); });
+    el.addEventListener('keydown', e => {
+      if (e.key === 'Enter') joinWaitlist(el.id.replace('-email', ''));
+    });
   });
 </script>
 </body>
